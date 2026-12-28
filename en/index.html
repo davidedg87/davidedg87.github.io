@@ -228,7 +228,6 @@ pre .cursor{display:inline-block;width:.55em;height:1.1em;background:var(--accen
 .proj>.split{margin-top:22px}
 .diagram.shot{padding:8px}.diagram.shot img{display:block;width:100%;height:auto;border-radius:9px}
 .links{margin:0;font-size:.92rem}
-#tesi{scroll-margin-top:90px}
 .split-text{display:flex;flex-direction:column;gap:18px;min-width:0}
 .card.wide .split dl{display:flex;flex-direction:column;gap:14px}
 .split .diagram{margin:0;position:sticky;top:24px}
@@ -285,7 +284,7 @@ pre .cursor{display:inline-block;width:.55em;height:1.1em;background:var(--accen
   <span class="k">string</span>[] Stack =
     [<span class="s">".NET 8"</span>, <span class="s">"Azure"</span>, <span class="s">"Kubernetes"</span>, <span class="s">"Service Bus"</span>];
 
-  <span class="c">// now: master's thesis on AIOps</span><span class="cursor"></span>
+  <span class="cursor"></span>
 }</pre>
     </div>
   </header>
@@ -351,18 +350,6 @@ pre .cursor{display:inline-block;width:.55em;height:1.1em;background:var(--accen
 
 
 
-      <article class="card wide" id="tesi">
-        <details class="proj" name="proj"><summary><div class="card-top"><div><span class="kicker">AI agent for incident diagnosis on Kubernetes</span><h3>An AI agent that finds the root cause of a Kubernetes failure and prepares the fix</h3></div><span class="tag wip">Thesis in progress</span></div><span class="more"><span class="m-o">Read more</span><span class="m-c">Close</span></span></summary>
-        <div class="split rev">
-          <div class="split-text">
-            <dl><div><dt>Context</dt><dd>Diagnosing an incident in a microservices system requires knowing how services depend on each other, which is often undocumented.</dd></div><div><dt>What I did</dt><dd>An agent rebuilds the <b>cluster topology</b> from manifests and logs, refreshes it when it goes stale, and uses it to find the root cause of an incident and prepare the <b>fix as a pull request</b>.</dd></div><div><dt>Key decisions</dt><dd>Evaluation with faults injected through Chaos Mesh on demo applications, comparing diagnosis with and without the topology on accuracy, time and cost.</dd></div></dl>
-            
-            <div class="chips"><span>Kubernetes</span><span>LLM agents</span><span>Chaos Mesh</span><span>AIOps</span></div>
-          </div>
-          <div class="diagram" role="img" aria-label="Graph of cluster services: an error appears on the gateway, the agent walks the dependencies back to the payments service, the root cause, and prepares a pull request"><svg class="v" viewBox="0 0 340 356" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><line class="g-edge trace t1" x1="170" y1="44" x2="84" y2="128"/><line class="g-edge " x1="170" y1="44" x2="256" y2="128"/><line class="g-edge " x1="84" y1="128" x2="256" y2="214"/><line class="g-edge " x1="256" y1="128" x2="256" y2="214"/><line class="g-edge trace t2" x1="84" y1="128" x2="84" y2="214"/><g class="g-node sym"><circle cx="170" cy="44" r="20"/><text class="t2" x="170" y="80" text-anchor="middle">gateway</text></g><g class="g-node "><circle cx="84" cy="128" r="20"/><text class="t2" x="56" y="132" text-anchor="end">orders</text></g><g class="g-node "><circle cx="256" cy="128" r="20"/><text class="t2" x="256" y="164" text-anchor="middle">catalog</text></g><g class="g-node root"><circle cx="84" cy="214" r="20"/><text class="t2" x="84" y="250" text-anchor="middle">payments</text></g><g class="g-node "><circle cx="256" cy="214" r="20"/><text class="t2" x="256" y="250" text-anchor="middle">database</text></g><text class="g-badge sym-b" x="198" y="30">error 500</text><text class="g-badge root-b" x="56" y="186" text-anchor="end">root cause</text><path class="g-edge trace t3" d="M84 252 V296"/><g class="n out g-agent"><rect x="30" y="296" width="280" height="54" rx="12"/><text class="t1" x="46" y="320">AI agent</text><text class="t2" x="46" y="336">topology → cause → PR</text><text class="g-pr" x="292" y="328" text-anchor="end">PR ✓</text></g></svg></div>
-        </div>
-        </details>
-      </article>
     </div>
   </section>
 
@@ -402,7 +389,7 @@ pre .cursor{display:inline-block;width:.55em;height:1.1em;background:var(--accen
       <div class="row"><span class="when">2018 — 2023</span><div><h4>Solution Developer · Engineering Ingegneria Informatica</h4><p>ASP.NET web applications for the energy and utility sector.</p></div></div>
       <div class="row"><span class="when">2016 — 2018</span><div><h4>Solution Developer Junior · Engineering Ingegneria Informatica</h4><p>Energy and Utilities division.</p></div></div>
       <div class="row"><span class="when">2013 — 2015</span><div><h4>C# and PL/SQL Analyst Programmer · Atelier+39</h4><p>Consultant for Engineering's Energy and Utilities division.</p></div></div>
-      <div class="row"><span class="when">Ongoing</span><div><h4>Master's degree in Computer Science · University of L'Aquila</h4><p>AICoNDA track (AI, Complex Networks, Data Analytics). Industry thesis in progress: <a href="#tesi">an AI agent that diagnoses incidents on Kubernetes →</a></p></div></div>
+      <div class="row"><span class="when">Ongoing</span><div><h4>Master's degree in Computer Science · University of L'Aquila</h4><p>AICoNDA track (AI, Complex Networks, Data Analytics).</p></div></div>
     </div>
   </section>
 
